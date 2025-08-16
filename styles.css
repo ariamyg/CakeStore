@@ -1,0 +1,243 @@
+/*.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    background-color: #FFF9DC;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 20px;
+    width: 20px;
+    z-index: 40;
+    border-bottom: 1px solid #ddd;
+}*/
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.menu-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    font-size: 2rem;
+    cursor: pointer;
+    z-index: 50;
+    background-color: #FFF9DC;
+    padding: 5px 10px;
+}
+
+.side-menu {
+    position: fixed;
+    top: 0;
+    right: -300px;
+    width: 250px;
+    height: 100vh; /* ← altura completa de la ventana */
+    background-color: #FFF9DC;
+    box-shadow: -2px 0 10px rgba(0,0,0,0.1);
+    transition: right 0.3s ease-in-out;
+    z-index: 90;
+    padding: 20px;
+    overflow-y: auto; /* ← aquí activamos el scroll */
+    scrollbar-width: none;         /* Firefox */
+    -ms-overflow-style: none;      /* Internet Explorer 10+ */
+}
+
+.side-menu::-webkit-scrollbar {
+    display: none;                 /* Chrome, Safari y Edge */
+}
+
+.side-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.side-menu ul li {
+    margin: 20px 0;
+    right: -300px;
+}
+
+.side-menu ul li a {
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.side-menu .close-btn {
+    font-size: 1.5rem;
+    cursor: pointer;
+    text-align: right;
+}
+
+.side-menu.open {
+    right: 0;
+}
+
+.product-categories {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.product-categories {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.category-toggle {
+    text-align: center;
+    padding: 10px 15px;
+    font-size: 1.2rem;
+    background-color: #FFF9DC;
+}
+
+.subcategory {
+    display: none;
+    padding-left: 20px;
+    margin-top: 2px;
+}
+
+.subcategory li {
+   
+    margin: 5px 0;
+}
+
+.category.open .subcategory {
+    display: block;
+}
+
+h3{
+    font-size: 1.2rem;
+}
+
+
+/* Ajuste de margen del contenido para dejar espacio a la navbar fija */
+.shop {
+    padding-top: 100px;
+}
+
+.subcategory li{
+    font-size: 1.2rem;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #FFF9DC;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.shop {
+    padding: 40px 20px;
+}
+
+.shop h1 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.product {
+    width: 250px;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-box {
+    border-radius: 15px;
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease-in-out;
+    overflow: hidden;
+}
+
+.image-box img {
+    width: 350px;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Efecto de agrandar la imagen al pasar el mouse */
+.image-box:hover img {
+    transform: scale(1.25);
+}
+
+
+.name {
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.price {
+    color: #555;
+}
+
+.view-all {
+    background-color: #f9e9b8;
+    border: 2px solid #333;
+    padding: 10px 25px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.view-all:hover {
+    background-color: #ffe488;
+}
+
+.footer {
+    margin-top: 80px;
+    background-color: #EB9E92;
+    overflow: hidden;
+    position: relative;
+    height: 60px;
+    display: flex;
+    align-items: center;
+}
+
+.wave-container {
+    width: 200%;
+    display: flex;
+    animation: scroll-left 7s linear infinite;
+}
+
+.wave-text {
+    display: flex;
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.wave-text p {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #1b1b1b;
+    margin: 0;
+    padding: 0 2rem;
+}
+
+
+@keyframes scroll-left {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-30%); }
+}

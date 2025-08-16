@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Cake Shop</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<header class="navbar">
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</header>
+
+<!-- Menú lateral oculto -->
+<nav id="sideMenu" class="side-menu">
+    <div class="close-btn" onclick="toggleMenu()">✖</div>
+    <ul>
+        <li><a href="#">Inicio</a></li>
+        <section class="product-categories">
+    
+        <li><a href="#category">Catalogo de Productos</a></li>        
+
+    <div class="category">
+        <h3 onclick="toggleCategory(this)">Galletas</h3>
+        <ul class="subcategory">
+            <li>Chocolate</li>
+            <li>Vanilla</li>
+            <li>Matcha</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h3 onclick="toggleCategory(this)">Pays</h3>
+        <ul class="subcategory">
+            <li>Turkish Mocha</li>
+            <li>Espresso</li>
+            <li>Decaf</li>
+        </ul>
+    </div>
+
+    <div class="category">
+        <h3 onclick="toggleCategory(this)">Pasteles</h3>
+        <ul class="subcategory">
+            <li>Dulce de Leche</li>
+            <li>Vanilla Chai</li>
+            <li>Strawberry</li>
+        </ul>
+    </div>
+</section>
+
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<body>
+    <section class="shop">
+        <h1>Cátalogo de productos</h1>
+        <h3>Galletas</h3>
+        <div class="products">
+            <div class="product">
+                <div class="image-box" style="background-color: #619CC0;">
+                    <img src="assents/Cookie-Transparent-Background-PNG.png" alt="Vanilla Chai" />
+                </div>
+                <p class="name">Galleta RedVelvet</p>
+                <p class="price">$20.00</p>
+                <button class="view-all">Hacer pedido</button>
+            </div>
+            <div class="product">
+                <div class="image-box" style="background-color: #FBE9E3;">
+                    <img src="assents/Cookie-Transparent-Background-PNG.png" alt="Turkish Mocha" />
+                </div>
+                <p class="name">Galleta Vainilla</p>
+                <p class="price">$12.00</p>
+                <button class="view-all">Hacer pedido</button>
+            </div>
+            <div class="product">
+                <div class="image-box" style="background-color: #F6C864;">
+                    <img src="assents/Cookie-Transparent-Background-PNG.png" alt="Dulce De Leche & Cookies" />
+                </div>
+                <p class="name">Dulce De Leche & Cookies</p>
+                <p class="price">$12.00</p>
+                <button class="view-all">Hacer pedido</button>
+            </div>
+            <div class="product">
+                <div class="image-box" style="background-color: #F5A947;">
+                    <img src="assents/Cookie-Transparent-Background-PNG.png" alt="Moroccan Honey Nut" />
+                </div>
+                <p class="name">Moroccan Honey Nut</p>
+                <p class="price">$12.00</p>
+                <button class="view-all">Hacer pedido</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+    <div class="wave-container">
+        <div class="wave-text">
+            <p>Realiza tu pedido por WhatsApp ✹ Realiza tu pedido por WhatsApp ✹ Realiza tu pedido por WhatsApp ✹ </p>
+            <p>Realiza tu pedido por WhatsApp ✹ Realiza tu pedido por WhatsApp ✹ Realiza tu pedido por WhatsApp ✹ </p>
+        </div>
+    </div>
+</footer>
+
+<script>
+    function toggleMenu() {
+        document.getElementById("sideMenu").classList.toggle("open");
+    }
+</script>
+
+<script>
+    function toggleMenu() {
+        document.getElementById("sideMenu").classList.toggle("open");
+    }
+
+    function toggleSubmenu(event) {
+        event.preventDefault();
+        const parent = event.target.closest(".has-submenu");
+        parent.classList.toggle("open");
+    }
+</script>
+
+<script>
+    function toggleMenu() {
+        document.getElementById("sideMenu").classList.toggle("open");
+    }
+
+    function toggleSubmenu(event) {
+        event.preventDefault();
+        const parent = event.target.closest(".has-submenu");
+        parent.classList.toggle("open");
+    }
+
+    function toggleCategory(button) {
+        const category = button.parentElement;
+        category.classList.toggle('open');
+    }
+</script>
+
+</body>
+</html>
